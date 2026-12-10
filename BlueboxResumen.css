@@ -107,7 +107,7 @@
   height: 5px;
 }
 .bluebox4::-webkit-scrollbar-thumb {
-  background-color: var(--blueC2);
+  background-color: var(--blueC2)!important;
 }
 .bluebox4::-webkit-scrollbar-track {
   border-radius: 0px;
