@@ -49,7 +49,7 @@ font-style:italic;}
   height: 5px;
 }
 .bluebox4Post::-webkit-scrollbar-thumb {
-  background-color: var(--blueC2);
+  background-color: var(--blueC2)!important;
 }
 .bluebox4Post::-webkit-scrollbar-track {
   border-radius: 0px;
